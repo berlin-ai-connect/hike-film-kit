@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Synthetic test route" xmlns="http://www.topografix.com/GPX/1/1">
+<trk><name>Illustrative ridge</name><trkseg>
+<trkpt lat="47.006" lon="10.006"><time>2025-07-01T08:00:00Z</time></trkpt>
+<trkpt lat="47.008" lon="10.008"><time>2025-07-01T08:12:00Z</time></trkpt>
+<trkpt lat="47.009" lon="10.012"><time>2025-07-01T08:23:00Z</time></trkpt>
+<trkpt lat="47.011" lon="10.013"><time>2025-07-01T08:31:00Z</time></trkpt>
+<trkpt lat="47.012" lon="10.011"><time>2025-07-01T08:43:00Z</time></trkpt>
+<trkpt lat="47.014" lon="10.014"><time>2025-07-01T08:57:00Z</time></trkpt>
+<trkpt lat="47.016" lon="10.015"><time>2025-07-01T09:08:00Z</time></trkpt>
+</trkseg></trk></gpx>

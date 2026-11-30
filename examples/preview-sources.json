@@ -1,0 +1,27 @@
+{
+  "extent_wgs84": [
+    9.998189356650416,
+    47.00257806106309,
+    10.022813569975144,
+    47.019420886004475
+  ],
+  "retrieved_utc": "2026-11-30",
+  "dem": [
+    "Copernicus_DSM_COG_10_N47_00_E009_00_DEM.tif",
+    "Copernicus_DSM_COG_10_N47_00_E010_00_DEM.tif"
+  ],
+  "dem_credit": "Terrain produced using Copernicus WorldDEM-30 \u00a9 DLR e.V. 2010\u20132014 and \u00a9 Airbus Defence and Space GmbH 2014\u20132018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "imagery": [
+    {
+      "id": "S2B_T32TNT_20250808T102555_L2A",
+      "date": "2025-08-08T10:27:46.950000Z",
+      "scene_cloud_percent": 0.00135
+    },
+    {
+      "id": "S2B_T32TNT_20250609T102744_L2A",
+      "date": "2025-06-09T10:27:50.495000Z",
+      "scene_cloud_percent": 0.255939
+    }
+  ],
+  "imagery_credit": "Contains modified Copernicus Sentinel data (2025)"
+}

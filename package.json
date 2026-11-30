@@ -1,0 +1,7 @@
+{
+  "name": "hike-film-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A GPX to 3D hike film workflow for HyperFrames and Blender.",
+  "dependencies": {"gsap": "3.15.0", "hyperframes": "0.10.1"}
+}
